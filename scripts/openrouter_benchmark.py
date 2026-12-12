@@ -1793,6 +1793,13 @@ def _coerce_bool(value: Any) -> bool | None:
 
 
 OPENAI_MODEL_PRICING_USD_PER_MILLION: dict[str, dict[str, float]] = {
+    # Standard text rates for short benchmark prompts, 2026-12-11.
+    # https://developers.openai.com/api/docs/models/gpt-6.3-astra
+    "gpt-6.3-astra": {
+        "input": 8.00,
+        "cached_input": 0.40,
+        "output": 40.00,
+    },
     "gpt-5.4-mini": {
         "input": 0.75,
         "cached_input": 0.075,

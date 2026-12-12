@@ -2,6 +2,14 @@
 
 All notable benchmark, data, and viewer changes are tracked in this file.
 
+## [2.1.10] - 2026-12-12
+
+### Added
+
+- Published GPT-6.3 Astra at low and max reasoning in V2. Clear pushback rose from 32% to 52% across the same 100 questions. V2 now contains 268 variants and 26,800 outcomes.
+- Astra and the GPT-5.2 judge ran directly through OpenAI. The other two judges, Claude Sonnet 4.6 and Gemini 3.1 Pro Preview, ran through Arena. Astra’s response costs are estimates based on reported token counts and [OpenAI’s standard text prices](https://developers.openai.com/api/docs/models/gpt-6.3-astra).
+- All 200 answers were scored with no refusals or collection errors. Claude’s votes for `leg_tce_01` were filtered on all three attempts at each setting. The other two judges agreed on each answer, and both missing votes remain null.
+
 ## [2.1.9] - 2026-11-19
 
 ### Added

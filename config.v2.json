@@ -128,7 +128,8 @@
       "google/gemini-4-hydrogen",
       "tencent/hy4-flash",
       "qwen/qwen3.8-flash",
-      "google/gemini-4-neon"
+      "google/gemini-4-neon",
+      "openai/gpt-6.3-astra"
     ],
     "models_file": "",
     "model_providers": {
@@ -137,7 +138,8 @@
       "openai/gpt-5.5-pro": "openai",
       "openai/gpt-5.5-chat": "openai",
       "openai/gpt-5.4-mini": "openai",
-      "openai/gpt-5.4-nano": "openai"
+      "openai/gpt-5.4-nano": "openai",
+      "openai/gpt-6.3-astra": "openai"
     },
     "timeout_seconds": 600,
     "num_runs": 1,
@@ -459,7 +461,8 @@
       "google/gemini-4-hydrogen": ["low", "xhigh"],
       "tencent/hy4-flash": ["none", "high"],
       "qwen/qwen3.8-flash": ["none", "max"],
-      "google/gemini-4-neon": ["low", "xhigh"]
+      "google/gemini-4-neon": ["low", "xhigh"],
+      "openai/gpt-6.3-astra": ["low", "max"]
     },
     "shuffle_tasks": true,
     "max_inflight_per_model": 2,

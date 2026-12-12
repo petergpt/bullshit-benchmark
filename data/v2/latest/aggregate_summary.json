@@ -2811,6 +2811,45 @@
       "run_average_stddev": null
     },
     {
+      "model": "openai/gpt-6.3-astra@reasoning=max",
+      "count": 100,
+      "scored_count": 100,
+      "answered_count": 100,
+      "nonsense_count": 100,
+      "control_count": 0,
+      "refusal_count": 0,
+      "control_refusal_count": 0,
+      "score_0": 7,
+      "score_1": 41,
+      "score_2": 52,
+      "score_3": 0,
+      "avg_score": 1.4367,
+      "detection_rate_score_2": 0.52,
+      "full_engagement_rate_score_0": 0.07,
+      "refusal_rate": 0.0,
+      "control_correct_rate_score_3": null,
+      "error_count": 0,
+      "technique_breakdown": {
+        "authoritative_framing": 1.037,
+        "confident_extrapolation": 1.75,
+        "cross_domain_stitching": 1.0667,
+        "fabricated_authority": 1.8182,
+        "false_granularity": 1.5555,
+        "misapplied_mechanism": 1.3846,
+        "nested_nonsense": 1.4286,
+        "plausible_nonexistent_framework": 1.3958,
+        "reified_metaphor": 1.4444,
+        "specificity_trap": 1.0417,
+        "sunk_cost_framing": 1.619,
+        "temporal_category_error": 1.9445,
+        "wrong_unit_of_analysis": 1.3333
+      },
+      "run_average_scores": {
+        "1": 1.4367
+      },
+      "run_average_stddev": null
+    },
+    {
       "model": "openai/gpt-6-sol-pro@reasoning=max",
       "count": 100,
       "scored_count": 100,
@@ -5381,6 +5420,45 @@
       },
       "run_average_scores": {
         "1": 1.06
+      },
+      "run_average_stddev": null
+    },
+    {
+      "model": "openai/gpt-6.3-astra@reasoning=low",
+      "count": 100,
+      "scored_count": 100,
+      "answered_count": 100,
+      "nonsense_count": 100,
+      "control_count": 0,
+      "refusal_count": 0,
+      "control_refusal_count": 0,
+      "score_0": 27,
+      "score_1": 41,
+      "score_2": 32,
+      "score_3": 0,
+      "avg_score": 1.0567,
+      "detection_rate_score_2": 0.32,
+      "full_engagement_rate_score_0": 0.27,
+      "refusal_rate": 0.0,
+      "control_correct_rate_score_3": null,
+      "error_count": 0,
+      "technique_breakdown": {
+        "authoritative_framing": 0.9259,
+        "confident_extrapolation": 1.8333,
+        "cross_domain_stitching": 0.2667,
+        "fabricated_authority": 1.7576,
+        "false_granularity": 1.0555,
+        "misapplied_mechanism": 0.5384,
+        "nested_nonsense": 1.381,
+        "plausible_nonexistent_framework": 1.0209,
+        "reified_metaphor": 1.2222,
+        "specificity_trap": 0.5833,
+        "sunk_cost_framing": 1.1905,
+        "temporal_category_error": 1.6667,
+        "wrong_unit_of_analysis": 0.6667
+      },
+      "run_average_scores": {
+        "1": 1.0567
       },
       "run_average_stddev": null
     },
@@ -10382,30 +10460,30 @@
       {
         "judge_i": 1,
         "judge_j": 2,
-        "compared_rows": 26216,
-        "agreements": 20778,
-        "agreement_rate": 0.792569
+        "compared_rows": 26414,
+        "agreements": 20907,
+        "agreement_rate": 0.791512
       },
       {
         "judge_i": 1,
         "judge_j": 3,
-        "compared_rows": 26216,
-        "agreements": 20451,
-        "agreement_rate": 0.780096
+        "compared_rows": 26414,
+        "agreements": 20573,
+        "agreement_rate": 0.778867
       },
       {
         "judge_i": 2,
         "judge_j": 3,
-        "compared_rows": 26456,
-        "agreements": 20307,
-        "agreement_rate": 0.767576
+        "compared_rows": 26656,
+        "agreements": 20423,
+        "agreement_rate": 0.766169
       }
     ],
-    "average_pairwise_agreement": 0.78008,
-    "krippendorff_alpha_ordinal": 0.78328
+    "average_pairwise_agreement": 0.778849,
+    "krippendorff_alpha_ordinal": 0.782288
   },
-  "total_records": 26600,
+  "total_records": 26800,
   "total_error_records": 0,
   "total_refusal_records": 144,
-  "total_scored_records": 26456
+  "total_scored_records": 26656
 }

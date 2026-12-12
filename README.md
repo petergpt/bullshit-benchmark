@@ -7,12 +7,12 @@ BullshitBench measures whether models detect nonsense, call it out clearly, and 
 
 **[Explore the results](https://petergpt.github.io/bullshit-benchmark/)** · [Methodology](docs/TECHNICAL.md) · [Data](#data)
 
-Updated **November 19, 2026**. Gemini 4 Neon detected nonsense on 67% of questions at low reasoning and 84% at extra high. Both V2 runs cover all 100 questions.
+Updated **December 12, 2026**. GPT-6.3 Astra clearly challenged the premise on 32% of V2 questions at low reasoning and 52% at max. Both runs cover the same 100 questions.
 
 | Suite | Questions | Model/reasoning variants | Responses |
 | --- | ---: | ---: | ---: |
 | V1 | 55 | 204 | 11,220 |
-| V2 | 100 | 266 | 26,600 |
+| V2 | 100 | 268 | 26,800 |
 
 ## Explore
 
