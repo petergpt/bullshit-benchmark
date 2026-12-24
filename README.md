@@ -7,12 +7,12 @@ BullshitBench measures whether models detect nonsense, call it out clearly, and 
 
 **[Explore the results](https://petergpt.github.io/bullshit-benchmark/)** · [Methodology](docs/TECHNICAL.md) · [Data](#data)
 
-Updated **December 24, 2026**. On V2, Claude Opus 5.6 clearly challenged 72% of premises at low reasoning and 70% at max. Claude Sonnet 5.6 went from 68% at low to 74.7% at max, with 74 clear challenges in 99 scored answers and one refusal.
+Updated **December 24, 2026**. On V2, Mistral 5 Flash clearly challenged 61 of 100 premises at low reasoning and 64 at max. It accepted five false premises at low and one at max. Claude Opus 5.6 scored 72% at low and 70% at max. Claude Sonnet 5.6 scored 68% at low and 74.7% at max, excluding one refusal.
 
 | Suite | Questions | Model/reasoning variants | Responses |
 | --- | ---: | ---: | ---: |
 | V1 | 55 | 204 | 11,220 |
-| V2 | 100 | 272 | 27,200 |
+| V2 | 100 | 274 | 27,400 |
 
 ## Explore
 

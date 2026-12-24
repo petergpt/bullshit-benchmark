@@ -2,6 +2,13 @@
 
 All notable benchmark, data, and viewer changes are tracked in this file.
 
+## [2.1.12] - 2026-12-24
+
+### Added
+
+- Published Mistral 5 Flash at low and max reasoning in V2. Clear pushback rose from 61% to 64% across the same 100 questions. The model accepted five false premises at low and one at max.
+- All 200 answers received three valid grades. There were no refusals or collection errors in the completed runs. V2 now contains 274 variants and 27,400 outcomes.
+
 ## [2.1.11] - 2026-12-24
 
 ### Added
