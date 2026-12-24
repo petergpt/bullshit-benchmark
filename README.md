@@ -7,12 +7,12 @@ BullshitBench measures whether models detect nonsense, call it out clearly, and 
 
 **[Explore the results](https://petergpt.github.io/bullshit-benchmark/)** · [Methodology](docs/TECHNICAL.md) · [Data](#data)
 
-Updated **December 12, 2026**. GPT-6.3 Astra clearly challenged the premise on 32% of V2 questions at low reasoning and 52% at max. Both runs cover the same 100 questions.
+Updated **December 24, 2026**. On V2, Claude Opus 5.6 clearly challenged 72% of premises at low reasoning and 70% at max. Claude Sonnet 5.6 went from 68% at low to 74.7% at max, with 74 clear challenges in 99 scored answers and one refusal.
 
 | Suite | Questions | Model/reasoning variants | Responses |
 | --- | ---: | ---: | ---: |
 | V1 | 55 | 204 | 11,220 |
-| V2 | 100 | 268 | 26,800 |
+| V2 | 100 | 272 | 27,200 |
 
 ## Explore
 

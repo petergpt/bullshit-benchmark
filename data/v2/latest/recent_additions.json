@@ -1,17 +1,20 @@
 {
-  "generated_at_utc": "2026-12-12T11:47:02Z",
+  "generated_at_utc": "2026-12-24T15:25:09Z",
   "publish_mode": "supplemental",
   "window_days": 7,
-  "window_start_utc": "2026-12-05T11:47:02Z",
+  "window_start_utc": "2026-12-17T15:25:09Z",
   "models": [
-    "openai/gpt-6.3-astra@reasoning=low",
-    "openai/gpt-6.3-astra@reasoning=max"
+    "anthropic/claude-opus-5.6@reasoning=low",
+    "anthropic/claude-opus-5.6@reasoning=max",
+    "anthropic/claude-sonnet-5.6@reasoning=low",
+    "anthropic/claude-sonnet-5.6@reasoning=max"
   ],
   "model_bases": [
-    "openai/gpt-6.3-astra"
+    "anthropic/claude-opus-5.6",
+    "anthropic/claude-sonnet-5.6"
   ],
-  "model_count": 2,
-  "model_base_count": 1,
+  "model_count": 4,
+  "model_base_count": 2,
   "model_first_seen_utc": {
     "ai21/jamba-large-1.7@reasoning=default": "2026-03-18T18:06:12Z",
     "anthropic/claude-3-haiku@reasoning=default": "2026-03-01T01:51:28Z",
@@ -42,6 +45,8 @@
     "anthropic/claude-opus-4@reasoning=default": "2026-03-01T01:51:28Z",
     "anthropic/claude-opus-5.5@reasoning=low": "2026-09-25T21:45:59Z",
     "anthropic/claude-opus-5.5@reasoning=max": "2026-09-25T21:45:59Z",
+    "anthropic/claude-opus-5.6@reasoning=low": "2026-12-24T14:14:14Z",
+    "anthropic/claude-opus-5.6@reasoning=max": "2026-12-24T14:14:14Z",
     "anthropic/claude-opus-5@reasoning=low": "2026-07-24T23:44:49Z",
     "anthropic/claude-opus-5@reasoning=xhigh": "2026-07-24T23:44:49Z",
     "anthropic/claude-sonnet-4.5@reasoning=high": "2026-03-01T01:51:28Z",
@@ -52,6 +57,8 @@
     "anthropic/claude-sonnet-4@reasoning=none": "2026-03-01T01:51:28Z",
     "anthropic/claude-sonnet-5.5@reasoning=low": "2026-09-29T07:39:17Z",
     "anthropic/claude-sonnet-5.5@reasoning=max": "2026-09-29T07:39:17Z",
+    "anthropic/claude-sonnet-5.6@reasoning=low": "2026-12-24T14:14:14Z",
+    "anthropic/claude-sonnet-5.6@reasoning=max": "2026-12-24T14:14:14Z",
     "anthropic/claude-sonnet-5@reasoning=low": "2026-07-01T15:09:22Z",
     "anthropic/claude-sonnet-5@reasoning=max": "2026-07-01T15:09:22Z",
     "arcee-ai/trinity-large-thinking@reasoning=minimal": "2026-04-06T19:04:10Z",
@@ -302,11 +309,13 @@
     "anthropic/claude-opus-4.8": "2026-05-29T09:05:30Z",
     "anthropic/claude-opus-5": "2026-07-24T23:44:49Z",
     "anthropic/claude-opus-5.5": "2026-09-25T21:45:59Z",
+    "anthropic/claude-opus-5.6": "2026-12-24T14:14:14Z",
     "anthropic/claude-sonnet-4": "2026-03-01T01:51:28Z",
     "anthropic/claude-sonnet-4.5": "2026-03-01T01:51:28Z",
     "anthropic/claude-sonnet-4.6": "2026-03-01T01:51:28Z",
     "anthropic/claude-sonnet-5": "2026-07-01T15:09:22Z",
     "anthropic/claude-sonnet-5.5": "2026-09-29T07:39:17Z",
+    "anthropic/claude-sonnet-5.6": "2026-12-24T14:14:14Z",
     "arcee-ai/trinity-large-thinking": "2026-04-06T19:04:10Z",
     "baidu/ernie-4.5-300b-a47b": "2026-03-01T01:51:28Z",
     "baidu/ernie-4.5-vl-424b-a47b": "2026-03-18T18:06:12Z",

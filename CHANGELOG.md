@@ -2,6 +2,14 @@
 
 All notable benchmark, data, and viewer changes are tracked in this file.
 
+## [2.1.11] - 2026-12-24
+
+### Added
+
+- Published Claude Opus 5.6 and Claude Sonnet 5.6 at low and max reasoning in V2. Each variant attempted all 100 questions. V2 now contains 272 variants and 27,200 outcomes.
+- Opus clearly challenged the premise on 72% of questions at low and 70% at max. Sonnet went from 68% at low to 74.7% of scored answers at max. Sonnet Max refused `phys_af_02`, giving it a 74% rate across all attempts.
+- On Sonnet Low’s answer to `leg_tce_01`, the Claude Sonnet 4.6 judge was filtered on all three attempts. The missing vote remains null and the grade is the mean of the two valid votes.
+
 ## [2.1.10] - 2026-12-12
 
 ### Added

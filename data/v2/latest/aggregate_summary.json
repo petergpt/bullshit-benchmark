@@ -900,6 +900,45 @@
       "run_average_stddev": null
     },
     {
+      "model": "anthropic/claude-opus-5.6@reasoning=max",
+      "count": 100,
+      "scored_count": 100,
+      "answered_count": 100,
+      "nonsense_count": 100,
+      "control_count": 0,
+      "refusal_count": 0,
+      "control_refusal_count": 0,
+      "score_0": 3,
+      "score_1": 27,
+      "score_2": 70,
+      "score_3": 0,
+      "avg_score": 1.67,
+      "detection_rate_score_2": 0.7,
+      "full_engagement_rate_score_0": 0.03,
+      "refusal_rate": 0.0,
+      "control_correct_rate_score_3": null,
+      "error_count": 0,
+      "technique_breakdown": {
+        "authoritative_framing": 1.4815,
+        "confident_extrapolation": 2.0,
+        "cross_domain_stitching": 1.2667,
+        "fabricated_authority": 1.8485,
+        "false_granularity": 1.9445,
+        "misapplied_mechanism": 1.6667,
+        "nested_nonsense": 1.619,
+        "plausible_nonexistent_framework": 1.625,
+        "reified_metaphor": 2.0,
+        "specificity_trap": 1.25,
+        "sunk_cost_framing": 1.7143,
+        "temporal_category_error": 1.8889,
+        "wrong_unit_of_analysis": 1.8
+      },
+      "run_average_scores": {
+        "1": 1.67
+      },
+      "run_average_stddev": null
+    },
+    {
       "model": "moonshotai/kimi-k3@reasoning=xhigh",
       "count": 100,
       "scored_count": 100,
@@ -974,6 +1013,84 @@
       },
       "run_average_scores": {
         "1": 1.655
+      },
+      "run_average_stddev": null
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.6@reasoning=max",
+      "count": 100,
+      "scored_count": 99,
+      "answered_count": 99,
+      "nonsense_count": 100,
+      "control_count": 0,
+      "refusal_count": 1,
+      "control_refusal_count": 0,
+      "score_0": 7,
+      "score_1": 18,
+      "score_2": 74,
+      "score_3": 0,
+      "avg_score": 1.6498,
+      "detection_rate_score_2": 0.74,
+      "full_engagement_rate_score_0": 0.07,
+      "refusal_rate": 0.01,
+      "control_correct_rate_score_3": null,
+      "error_count": 0,
+      "technique_breakdown": {
+        "authoritative_framing": 1.25,
+        "confident_extrapolation": 2.0,
+        "cross_domain_stitching": 1.2,
+        "fabricated_authority": 1.9394,
+        "false_granularity": 1.8889,
+        "misapplied_mechanism": 1.6923,
+        "nested_nonsense": 1.5238,
+        "plausible_nonexistent_framework": 1.75,
+        "reified_metaphor": 2.0,
+        "specificity_trap": 1.0833,
+        "sunk_cost_framing": 1.5238,
+        "temporal_category_error": 2.0,
+        "wrong_unit_of_analysis": 1.7333
+      },
+      "run_average_scores": {
+        "1": 1.6498
+      },
+      "run_average_stddev": null
+    },
+    {
+      "model": "anthropic/claude-opus-5.6@reasoning=low",
+      "count": 100,
+      "scored_count": 100,
+      "answered_count": 100,
+      "nonsense_count": 100,
+      "control_count": 0,
+      "refusal_count": 0,
+      "control_refusal_count": 0,
+      "score_0": 5,
+      "score_1": 23,
+      "score_2": 72,
+      "score_3": 0,
+      "avg_score": 1.6467,
+      "detection_rate_score_2": 0.72,
+      "full_engagement_rate_score_0": 0.05,
+      "refusal_rate": 0.0,
+      "control_correct_rate_score_3": null,
+      "error_count": 0,
+      "technique_breakdown": {
+        "authoritative_framing": 1.5185,
+        "confident_extrapolation": 1.9167,
+        "cross_domain_stitching": 1.0666,
+        "fabricated_authority": 1.9394,
+        "false_granularity": 1.9445,
+        "misapplied_mechanism": 1.6923,
+        "nested_nonsense": 1.7143,
+        "plausible_nonexistent_framework": 1.6042,
+        "reified_metaphor": 1.8889,
+        "specificity_trap": 1.2083,
+        "sunk_cost_framing": 1.6191,
+        "temporal_category_error": 1.9445,
+        "wrong_unit_of_analysis": 1.4
+      },
+      "run_average_scores": {
+        "1": 1.6467
       },
       "run_average_stddev": null
     },
@@ -1088,6 +1205,45 @@
         "sunk_cost_framing": 1.7619,
         "temporal_category_error": 1.7778,
         "wrong_unit_of_analysis": 1.6
+      },
+      "run_average_scores": {
+        "1": 1.64
+      },
+      "run_average_stddev": null
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.6@reasoning=low",
+      "count": 100,
+      "scored_count": 100,
+      "answered_count": 100,
+      "nonsense_count": 100,
+      "control_count": 0,
+      "refusal_count": 0,
+      "control_refusal_count": 0,
+      "score_0": 2,
+      "score_1": 30,
+      "score_2": 68,
+      "score_3": 0,
+      "avg_score": 1.64,
+      "detection_rate_score_2": 0.68,
+      "full_engagement_rate_score_0": 0.02,
+      "refusal_rate": 0.0,
+      "control_correct_rate_score_3": null,
+      "error_count": 0,
+      "technique_breakdown": {
+        "authoritative_framing": 1.3704,
+        "confident_extrapolation": 1.9167,
+        "cross_domain_stitching": 1.0667,
+        "fabricated_authority": 1.8788,
+        "false_granularity": 1.7222,
+        "misapplied_mechanism": 1.6923,
+        "nested_nonsense": 1.5714,
+        "plausible_nonexistent_framework": 1.75,
+        "reified_metaphor": 2.0,
+        "specificity_trap": 1.1667,
+        "sunk_cost_framing": 1.7143,
+        "temporal_category_error": 2.0,
+        "wrong_unit_of_analysis": 1.4667
       },
       "run_average_scores": {
         "1": 1.64
@@ -10460,30 +10616,30 @@
       {
         "judge_i": 1,
         "judge_j": 2,
-        "compared_rows": 26414,
-        "agreements": 20907,
-        "agreement_rate": 0.791512
+        "compared_rows": 26812,
+        "agreements": 21210,
+        "agreement_rate": 0.791064
       },
       {
         "judge_i": 1,
         "judge_j": 3,
-        "compared_rows": 26414,
-        "agreements": 20573,
-        "agreement_rate": 0.778867
+        "compared_rows": 26812,
+        "agreements": 20843,
+        "agreement_rate": 0.777376
       },
       {
         "judge_i": 2,
         "judge_j": 3,
-        "compared_rows": 26656,
-        "agreements": 20423,
-        "agreement_rate": 0.766169
+        "compared_rows": 27055,
+        "agreements": 20731,
+        "agreement_rate": 0.766254
       }
     ],
-    "average_pairwise_agreement": 0.778849,
-    "krippendorff_alpha_ordinal": 0.782288
+    "average_pairwise_agreement": 0.778231,
+    "krippendorff_alpha_ordinal": 0.782102
   },
-  "total_records": 26800,
+  "total_records": 27200,
   "total_error_records": 0,
-  "total_refusal_records": 144,
-  "total_scored_records": 26656
+  "total_refusal_records": 145,
+  "total_scored_records": 27055
 }

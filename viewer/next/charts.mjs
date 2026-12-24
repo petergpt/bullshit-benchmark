@@ -190,7 +190,7 @@ function rateDetails(model, options) {
   const other = options.excludeRefusals ? model.greenRateAllAttempts : model.greenRateExcludingRefusals;
   const comparison = finite(other) && pct(other) !== pct(model.greenRate)
     ? ` · ${pct(other)} ${options.excludeRefusals ? 'incl.' : 'excl.'} refusals` : '';
-  return [`${primary}${comparison}`, `${number.format(model.total)} attempts · ${model.refusal} refusals`];
+  return [`${primary}${comparison}`, `${number.format(model.total)} attempts · ${model.refusal} ${model.refusal === 1 ? 'refusal' : 'refusals'}`];
 }
 function interactiveMark(group, model, options, tooltip, detail) {
   detail = [...rateDetails(model, options), ...detail.filter(Boolean)];

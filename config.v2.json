@@ -7,8 +7,10 @@
       "openai/gpt-6-sol-pro",
       "openai/gpt-6-luna",
       "openai/gpt-6-luna-pro",
+      "anthropic/claude-opus-5.6",
       "anthropic/claude-opus-5.5",
       "anthropic/claude-opus-5",
+      "anthropic/claude-sonnet-5.6",
       "anthropic/claude-sonnet-5.5",
       "anthropic/claude-sonnet-5",
       "anthropic/claude-fable-5.1",
@@ -152,11 +154,13 @@
     "store_response_raw": true,
     "model_reasoning_efforts": {
       "openai/gpt-6.1-sol": ["low", "max"],
+      "anthropic/claude-sonnet-5.6": ["low", "max"],
       "anthropic/claude-sonnet-5.5": ["low", "max"],
       "openai/gpt-6-sol": ["none", "max"],
       "openai/gpt-6-sol-pro": ["none", "max"],
       "openai/gpt-6-luna": ["none", "max"],
       "openai/gpt-6-luna-pro": ["none", "max"],
+      "anthropic/claude-opus-5.6": ["low", "max"],
       "anthropic/claude-opus-5.5": ["low", "max"],
       "openai/gpt-6-astra": ["low", "max"],
       "anthropic/claude-fable-5.1": ["low", "max"],
@@ -481,6 +485,13 @@
           "require_parameters": true
         }
       },
+      "anthropic/claude-sonnet-5.6": {
+        "provider": {
+          "order": ["Anthropic"],
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
       "anthropic/claude-sonnet-5.5": {
         "provider": {
           "order": ["Anthropic"],
@@ -512,6 +523,13 @@
       "openai/gpt-6-luna-pro": {
         "provider": {
           "order": ["OpenAI"],
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "anthropic/claude-opus-5.6": {
+        "provider": {
+          "order": ["Anthropic"],
           "allow_fallbacks": false,
           "require_parameters": true
         }
